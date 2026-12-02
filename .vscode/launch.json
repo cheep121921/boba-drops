@@ -1,0 +1,10 @@
+{
+    "configurations": [
+        {
+            "type": "chrome",
+            "name": "http://127.0.0.1:3000/index.html?serverWindowId=243cfa23-fee3-4633-8a94-111086c3d18b",
+            "request": "launch",
+            "url": "http://127.0.0.1:3000/index.html?serverWindowId=243cfa23-fee3-4633-8a94-111086c3d18b"
+        }
+    ]
+}
